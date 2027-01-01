@@ -65,7 +65,8 @@ The app recognizes the UltraFine monitors whose brightness macOS controls itself
 | UltraFine 4K, 21.5 inch             | 22MD4KA          | Not yet            |
 | UltraFine 4K, 23.7 inch             | 24MD4KL          | Not yet            |
 
-Owners of the other models describe the same fault, so the fix should help there too. Please
+The 27MD5KA and 27MD5KB report the same model number, so the app can't tell them apart. Owners of the
+other models describe the same fault, so the fix should help there too. Please
 [open an issue](https://github.com/maelos-software/ultrafine-wake/issues) and say whether it does.
 
 Other LG monitors with UltraFine in their name aren't supported, because macOS can't set their
