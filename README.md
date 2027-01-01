@@ -56,18 +56,19 @@ brew install --cask ultrafine-wake
 
 ## Monitors
 
-The app recognizes the UltraFine monitors whose brightness macOS controls itself.
+UltraFine Wake is made for all UltraFine monitors whose brightness macOS controls itself.
 
-| Monitor                             | Model            | Used with this fix |
-| ----------------------------------- | ---------------- | ------------------ |
-| UltraFine 5K, Thunderbolt only      | 27MD5KA, 27MD5KB | Yes                |
-| UltraFine 5K, Thunderbolt and USB-C | 27MD5KL          | Not yet            |
-| UltraFine 4K, 21.5 inch             | 22MD4KA          | Not yet            |
-| UltraFine 4K, 23.7 inch             | 24MD4KL          | Not yet            |
+| Monitor                             | Model            |
+| ----------------------------------- | ---------------- |
+| UltraFine 5K, Thunderbolt only      | 27MD5KA, 27MD5KB |
+| UltraFine 5K, Thunderbolt and USB-C | 27MD5KL          |
+| UltraFine 4K, 21.5 inch             | 22MD4KA          |
+| UltraFine 4K, 23.7 inch             | 24MD4KL          |
 
-The 27MD5KA and 27MD5KB report the same model number, so the app can't tell them apart. Owners of the
-other models describe the same fault, so the fix should help there too. Please
-[open an issue](https://github.com/maelos-software/ultrafine-wake/issues) and say whether it does.
+It should work on every one of them, because macOS controls their brightness the same way and their
+owners describe the same fault. The fix was validated on the first 5K in the list, the one at hand. If it
+doesn't help on yours, please
+[open an issue](https://github.com/maelos-software/ultrafine-wake/issues).
 
 Other LG monitors with UltraFine in their name aren't supported, because macOS can't set their
 brightness.
